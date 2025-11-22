@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #d6c8f5;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.seccion-contenedor{
+    width: 40%;
+    height: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #1a1832;
+    border-radius: 10px;
+    color: white;
+}
+
+.seccion-titulo{
+    width: 100%;
+    height: 20%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 25px;
+}
+
+.bi-x-lg{
+    align-self: flex-end;
+    font-size: 20px;
+    color: #d6c8f5 ;
+}
+
+#titulo{
+    font-size: 18px;
+    text-align: center;
+    color: #c0c0c4;
+}
+
+.seccion-valoracion{
+    width: 80%;
+    height: 40%;
+    background-color: #282547;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.pregunta{
+    font-size: 14px;
+}
+
+.iconos{
+    width: 70%;
+    height: 60px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.bi-star-fill{
+    font-size: 25px;
+    color: #ffd700; 
+}
+
+.bi-star{
+    font-size: 25px;
+    color: gold;
+}
+
+.contenedor-pie{
+    width: 95%;
+    height: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 12px;
+    color: #605d88 ;
+}
+
+.contenedor-boton{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boton-return{
+    width: 200px;
+    height: 45px;
+    background: linear-gradient(141deg,rgba(103, 44, 185, 0.863) 49%, rgba(98, 23, 174, 0.884) 50%);
+    border-radius: 5px;   
+    border: none;
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+footer{
+    width: 100%;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.parrafo-footer{
+    font-size: 10px;
+    color: #605d88;
+}
